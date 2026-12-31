@@ -22,3 +22,9 @@
 - [ ] Systems Programming
 - [ ] Distributed Systems
 - [ ] Cloud Infrastructure
+
+## Learning Method
+
+- Top-down Learning
+- Bottom-up Learning
+- Problem-based Learning
